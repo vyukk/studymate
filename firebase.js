@@ -3,24 +3,21 @@ import { initializeApp } from 'firebase/app';
 import { getAuth } from 'firebase/auth';
 import { getFirestore } from 'firebase/firestore';
 
-// TODO: Replace with your Firebase project configuration
+// Use environment variables (VITE_ prefix required in Vite)
 const firebaseConfig = {
-  apiKey: "AIzaSyCRqGX_Q0ddoJCtOh1zSFW4Hcz4o3OD8c0",
-  authDomain: "studybuddy-8ec79.firebaseapp.com",
-  projectId: "studybuddy-8ec79",
-  storageBucket: "studybuddy-8ec79.firebasestorage.app",
-  messagingSenderId: "993594149916",
-  appId: "1:993594149916:web:577d567c883c08bee963d9",
-  measurementId: "G-NWYW68QZ5F"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID,
 };
 
 // Initialize Firebase
 const app = initializeApp(firebaseConfig);
 
-// Initialize Firebase Authentication and get a reference to the service
 export const auth = getAuth(app);
-
-// Initialize Cloud Firestore and get a reference to the service
 export const db = getFirestore(app);
 
 export default app;

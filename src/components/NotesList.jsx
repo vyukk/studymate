@@ -181,7 +181,7 @@ const NotesList = () => {
                 </div>
               </div>
               
-              <div className="px-6 pb-4">
+              <div className="px-6 pb-5">
                 <div className="flex justify-end space-x-2">
                   <button
                     onClick={() => handleEditNote(note)}

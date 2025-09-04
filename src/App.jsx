@@ -65,7 +65,7 @@ function App() {
             onClick={toggleDarkMode}
             className="p-2 rounded-lg bg-white dark:bg-gray-800 shadow-md hover:shadow-lg transition-all duration-200"
           >
-            {darkMode ? '☀️' : '🌙'}
+            {darkMode ? '☀️' : '🌚'}
           </button>
         </div>
         {showSignup ? (
